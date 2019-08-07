@@ -1,6 +1,6 @@
 # Openai ROS in Local PC (not RDS)   
 
-** openai ros site: https://bitbucket.org/theconstructcore/openai_ros/src/kinetic-devel/**
+**openai ros site: https://bitbucket.org/theconstructcore/openai_ros/src/kinetic-devel/**
 
 [참고](https://answers.ros.org/question/304330/openai_ros-example-in-local-computer-does-not-work/)
 
