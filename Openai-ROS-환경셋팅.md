@@ -43,6 +43,12 @@ catkin_make
 source devel/setup.bash
 ```
 
-5. ```bash sim_ws$ roslaunch gym_construct main.launch ```
+5. Launch gym_construct
+```bash 
+sim_ws$ roslaunch gym_construct main.launch 
+```
 
-6. ```bash openai_ws$ roslaunch openai_examples_projects start_training.launch ```
+6. Launch rl algorithm
+```bash 
+openai_ws$ roslaunch openai_examples_projects start_training.launch 
+```
