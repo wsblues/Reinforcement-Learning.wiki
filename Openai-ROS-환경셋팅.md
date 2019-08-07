@@ -2,7 +2,7 @@
 
 **openai ros site: https://bitbucket.org/theconstructcore/openai_ros/src/kinetic-devel/**
 
-site for setting in Local Pc : [참고](https://answers.ros.org/question/304330/openai_ros-example-in-local-computer-does-not-work/)
+**site for setting in Local Pc : [Here]**(https://answers.ros.org/question/304330/openai_ros-example-in-local-computer-does-not-work/)
 
 1. Download openai_ros pkgs
 ```bash
